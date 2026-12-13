@@ -340,8 +340,7 @@ public class DashboardActivity extends AppCompatActivity {
             String name = prefsHelper.getChildName();
             new MaterialAlertDialogBuilder(this)
                     .setTitle(name)
-                    .setMessage("Signed in as:
-" + email)
+                    .setMessage("Signed in as:" + email)
                     .setPositiveButton("OK", null)
                     .show();
         });
